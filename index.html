@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Surprise! 🎁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app">
+        <section id="step-1" class="screen active fade-in">
+            <h1>Happy Birthday, Beautiful! 🎂</h1>
+            <p>Today is all about celebrating the most amazing person in my world. Ready for your special day?</p>
+            <button class="animated-btn" onclick="nextStep()">Let's Gooo</button>
+        </section>
+
+        <section id="step-2" class="screen hidden slide-in-up">
+            <div class="letter-container">
+                <h2>A Birthday Love Letter ❤️</h2>
+                <div class="envelope">
+
+[Image of a pink envelope]
+</div>
+                <p class="to-text">To My Birthday Princess</p>
+                <div class="message-content">
+                    <p>My dearest birthday girl, today marks another year of your incredible existence. You deserve all the magic, all the dreams, and all the love this world has to offer. Forever yours.</p>
+                </div>
+                <button class="animated-btn" onclick="nextStep()">Continue It ✨</button>
+            </div>
+        </section>
+
+        <section id="step-3" class="screen hidden slide-in-up">
+            <h2>It's Cake Time! 🍰</h2>
+            <p>Make your birthday wish come true! **Drag your finger/mouse across the cake to cut it!**</p>
+            <div class="cake-area">
+                <div class="cake-base">
+                    <div class="candle-flame"></div>
+                    <div class="candle"></div>
+                </div>
+                <div id="cutting-progress">Cutting Progress: 0%</div>
+            </div>
+            <button id="cut-btn" class="animated-btn" onclick="nextStep()" disabled>Perfect Cut!</button>
+        </section>
+
+        <section id="step-4" class="screen hidden slide-in-up">
+            <h2>Time to Make a Wish! ⭐</h2>
+            <p>Close your eyes and make your birthday wish!</p>
+            <div class="wish-image"></div>
+            <button class="animated-btn" onclick="nextStep()">I've Made My Wish!</button>
+        </section>
+
+        <section id="step-5" class="screen hidden slide-in-up">
+            <h2>Birthday Vibes Playlist 🎶</h2>
+            <p>Choose your birthday soundtrack</p>
+            <div class="playlist-cover"></div>
+            <button class="animated-btn" onclick="nextStep()">Continue to Birthday Surprise</button>
+        </section>
+        
+        <section id="step-6" class="screen hidden slide-in-up">
+            <h2>Birthday Wishes Cards 🎁</h2>
+            <p>Click each card to reveal a birthday message!</p>
+            <div class="cards-grid">
+                <div class="flip-card" data-card-id="1" onclick="flipCard(this)">...</div>
+                <div class="flip-card" data-card-id="2" onclick="flipCard(this)">...</div>
+                <div class="flip-card" data-card-id="3" onclick="flipCard(this)">...</div>
+            </div>
+            <button id="unlock-btn" class="animated-btn" onclick="nextStep()" disabled>All Birthday Wishes Unlocked!</button>
+        </section>
+
+        <section id="step-7" class="screen hidden fade-in">
+            <div class="final-letter-container">
+                <h2>Final Birthday Letter 💌</h2>
+                <p>May this new year bring you everything your heart desires and more joy than you can imagine.</p>
+                <p class="seal-prompt">Sealing the letter completes your birthday experience.</p>
+                <button class="animated-btn" onclick="sealExperience()">Seal The Letter</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
